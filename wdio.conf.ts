@@ -1,3 +1,4 @@
+import allureReporter from '@wdio/allure-reporter'
 export const config: WebdriverIO.Config = {
 
     runner: 'local',
@@ -58,9 +59,13 @@ export const config: WebdriverIO.Config = {
     
    
     afterStep: async function (step, scenario, result, context) {
-        if (!result.passed) {
-            await browser.takeScreenshot();
-        }
+       
+        
+        const screenshot = await browser.takeScreenshot();
+        
+       
+        allureReporter.addAttachment('Captura de pantalla', Buffer.from(screenshot, 'base64'), 'image/png');
+    
     },
 
    cucumberOpts: {

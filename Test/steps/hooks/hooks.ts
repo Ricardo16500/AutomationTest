@@ -8,9 +8,12 @@ const pages = {
 };
 Before({ name: 'Solo si no tiene tag especial', tags: 'not @noBefore'} ,async () => {
     
-    
+    if (await LoginPage.getPop().isDisplayed()) {
     await LoginPage.waitForAppToLoad();
     await LoginPage.clickPopUpButton();
-
-    //await LoginPage.clickNotificationPopUpButton();
+    }
+    if (await LoginPage.getNotificationPopUp().isDisplayed()) {
+        await LoginPage.clickNotificationPopUpButton();
+    }
+    
 });

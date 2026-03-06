@@ -9,4 +9,4 @@ Scenario Outline: Registro exitoso de un nuevo cliente
     And Ingreso el texto: "Prueba123" en el campo: "password"
     And Ingreso el texto: "Prueba123" en el campo: "reEnterPassword"
     When Presiono el boton de nuevo registro
-    Then Debería ver un mensaje en la nueva pantalla
+    Then Deberia ver un mensaje en la nueva pantalla

@@ -5,7 +5,7 @@ yarn.lock
 package.json
 tsconfig.json
 package.json
-
+generate-report.js
 # Dependencias (Evita lo que ves en image_dd299f.png)
 node_modules/*
 
