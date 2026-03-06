@@ -39,10 +39,10 @@ export const config: WebdriverIO.Config = {
     
 
    specs: [
-    './Test/features/login.feature',
+   './Test/features/login.feature',
     './Test/features/login_failed.feature',
      './Test/features/signInSuccess.feature',
-     './Test/features/signInFailed.feature'
+    './Test/features/signInFailed.feature'
    ],
 
     framework: 'cucumber',
@@ -50,7 +50,7 @@ export const config: WebdriverIO.Config = {
  reporters: [
         'spec',
         ['allure', {
-            outputDir: 'allure-results',
+            outputDir: 'allure-report',
             disableWebdriverStepsReporting: true,
             disableWebdriverScreenshotsReporting: false,
             useCucumberStepReporter: true 

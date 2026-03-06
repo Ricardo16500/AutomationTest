@@ -6,11 +6,11 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "wdio": "wdio run ./wdio.conf.ts",
-    "report:generate": "allure generate allure-results --clean -o allure-report",
-    "report:open": "allure open allure-report",
+   "report:generate": "allure generate allure-results --clean -o allure-report/report",
+    "report:open": "allure open allure-report/report",
     "test:allure": "npm run wdio || npm run report:generate && npm run report:open",
     "report:unique": "node generate-report.js",
-    "test:full": "npm run test || npm run report:unique"
+    "test:full": "npm run wdio || npm run report:unique"
   },
   "keywords": [],
   "author": "",
